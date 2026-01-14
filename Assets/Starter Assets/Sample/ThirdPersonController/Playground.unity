@@ -205,6 +205,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5f50160577884954393f418f1818837d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 495095053}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5f50160577884954393f418f1818837d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 495095055}
   m_SourcePrefab: {fileID: 100100000, guid: 5f50160577884954393f418f1818837d, type: 3}
 --- !u!1 &495095052 stripped
 GameObject:
@@ -256,6 +259,18 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
+--- !u!114 &495095055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 495095052}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb3a6f491cec609489c6b0199e153e42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
 --- !u!1 &542508511
 GameObject:
   m_ObjectHideFlags: 0
